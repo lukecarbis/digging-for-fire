@@ -5,7 +5,7 @@ categories:
   - History
 ---
 
-This talk was given at a roundtable organised by Alex-Med in Alexandria, on the 28th–30th of April in 2004.
+This talk was given by **Sandro Manzoni**, at a roundtable organised by Alex-Med in Alexandria, on the 28th–30th of April in 2004.
 
 It was Published in Alexandrie Info, no. 23, December 2004, pp. 8–11.
 
@@ -15,12 +15,6 @@ I have reproduced it here for discoverability and posterity. English translation
 
 {{< language emoji="🇫🇷" lang="fr" >}}
 # Alexandrie, passerelle entre l'Orient et l'Occident
-
-**Intervention faite par Sandro Manzoni**
-
-lors de la Table Ronde organisée par Alex-Med, à Alexandrie, du 28 au 30 avril 2004
-
-## Introduction
 
 Située au point d'articulation entre l'Afrique et l'Europe, Alexandrie a été une passerelle entre l'Orient et l'Occident surtout durant deux grands moments de son histoire : la "période Ptolémaïque" et, 18 siècles plus tard, la "période moderne".
 
@@ -95,12 +89,6 @@ Ce rôle de passerelle semble être sa plus noble et heureuse vocation. Je lui s
 
 {{< language emoji="🇬🇧" lang="en" >}}
 # Alexandria, a Bridge Between East and West
-
-**Sandro Manzoni**
-
-*Talk given at the roundtable organised by Alex-Med in Alexandria, 28–30 April 2004. Published in Alexandrie Info, no. 23, December 2004, pp. 8–11.*
-
-## Introduction
 
 Situated at the meeting point of Africa and Europe, Alexandria served as a bridge between East and West above all during two major periods in its history: the Ptolemaic period and, eighteen centuries later, the modern period.
 
