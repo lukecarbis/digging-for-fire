@@ -5,22 +5,24 @@ categories:
   - History
 ---
 
-This talk was given by **Sandro Manzoni**, at a roundtable organised by Alex-Med in Alexandria, on the 28th–30th of April in 2004.
+This talk was given by **Sandro Manzoni, at a roundtable organised by Alex-Med in Alexandria, on the 28th–30th of April in 2004.
 
 It was Published in Alexandrie Info, no. 23, December 2004, pp. 8–11.
 
 I have reproduced it here for discoverability and posterity. English translation by ChatGPT.
 
+---
+
 {{< languages >}}
 
 {{< language emoji="🇫🇷" lang="fr" >}}
-# Alexandrie, passerelle entre l'Orient et l'Occident
+## Alexandrie, passerelle entre l'Orient et l'Occident
 
 Située au point d'articulation entre l'Afrique et l'Europe, Alexandrie a été une passerelle entre l'Orient et l'Occident surtout durant deux grands moments de son histoire : la "période Ptolémaïque" et, 18 siècles plus tard, la "période moderne".
 
 Je me propose de relever quelques aspects qui illustrent cette vocation à relier, à unir (pas à unifier) et à rassembler la diversité dans un ensemble aux contours relativement larges et souples.
 
-## La période Ptolémaïque (331 à 30 av. J.-C.)
+### La période Ptolémaïque (331 à 30 av. J.-C.)
 
 "Alexandrie est née d'un rêve d'Alexandre le Grand (356-323 av. J.-C) qui voulait marier l'Orient et l'Occident" (Paul Balta). Selon Plutarque, Alexandre voulait:
 
@@ -48,7 +50,7 @@ Né - dix ans après la mort de Cléopâtre - d'une famille de notables, Philon 
 
 18 siècles plus tard, Alexandrie va ressusciter et connaître une nouvelle phase de développement rapide.
 
-## La période moderne (1798 à 1952)
+### La période moderne (1798 à 1952)
 
 Je fixe le début de cette période à l'arrivée de l'expédition de Bonaparte en 1798. Alexandrie n'est alors qu'une simple bourgade d'environ 6000 habitants. Mais le véritable fondateur de l'Alexandrie moderne, c'est Mohamed Ali (1769-1849) dont le pouvoir sur l'Egypte devint effectif à partir de 1805. Pour renforcer sa position personnelle, il décide de moderniser l'Egypte et, dans ce but, il fait appel à des étrangers aux compétences diverses. Le pays connaîtra une vague d'immigration qui durera plus d'un siècle. Sa dynastie prendra fin en 1952, avec le départ du roi Farouk I, chassé d'Egypte par le Comité des Officiers libres. A l'aide de quelques exemples, j'aimerais montrer que cette Alexandrie, cette Europa ad Aegyptum, deviendra un carrefour où se rencontrèrent alors l'Orient et l'Occident.
 
@@ -76,7 +78,7 @@ Cette Alexandrie, ville libre et ouverte au Monde, lieu de rencontres et souvent
 
 Ayant passé toute ma jeunesse à Alexandrie (1938 à 1958), je lui dois d'avoir acquis rapidement mon identité personnelle et plusieurs appartenances, toutes d'ordre culturel et spirituel, y compris l'arabo-musulmane et l'égyptienne-copte. Je n'ai jamais douté de mon identité et je ne me suis jamais senti étranger dans les pays où j'ai vécu : Egypte, Italie, Canada, Suisse. Aujourd'hui, je considère l'Humanité comme ma tribu et la Planète-terre mon village. Cette attitude a aidé bien des Alexandrins cosmopolites à s'intégrer dans leurs différents pays d'accueil !
 
-## Une noble et heureuse vocation
+### Une noble et heureuse vocation
 
 Durant ces deux périodes de sa longue histoire, Alexandrie "éclair resplendissant le long des millénaires" (Ungaretti), a eu un rôle de passerelle entre l'Orient et l'Occident : la civilisation pharaonique, la civilisation hellénistique et la spiritualité hébraïque ; plus tard, le monde arabo-musulman et l'Europe des Lumières. Ce rôle semble lui avoir convenu, car elle connut durant ces périodes un rapide développement économique, social et culturel et parmi ses habitants régna un esprit fait de légèreté (poésie, nokat), de tolérance et de joie de vivre.
 
@@ -88,13 +90,13 @@ Ce rôle de passerelle semble être sa plus noble et heureuse vocation. Je lui s
 {{< /language >}}
 
 {{< language emoji="🇬🇧" lang="en" >}}
-# Alexandria, a Bridge Between East and West
+## Alexandria, a Bridge Between East and West
 
 Situated at the meeting point of Africa and Europe, Alexandria served as a bridge between East and West above all during two major periods in its history: the Ptolemaic period and, eighteen centuries later, the modern period.
 
 I would like to draw attention to a few examples of this calling to connect, to unite without making uniform, and to bring diverse peoples and traditions together within a broad and flexible whole.
 
-## The Ptolemaic period (331–30 BCE)
+### The Ptolemaic period (331–30 BCE)
 
 “Alexandria was born of a dream of Alexander the Great (356–323 BCE), who wanted to marry East and West” (Paul Balta). According to Plutarch, Alexander wanted:
 
@@ -124,7 +126,7 @@ Born into a prominent family ten years after Cleopatra’s death, Philo of Alexa
 
 Eighteen centuries later, Alexandria would come back to life and enter a new phase of rapid growth.
 
-## The modern period (1798–1952)
+### The modern period (1798–1952)
 
 I date the beginning of this period to the arrival of Bonaparte’s expedition in 1798. At the time, Alexandria was little more than a small town of some 6,000 people. The real founder of modern Alexandria, however, was Mohamed Ali (1769–1849), who gained effective control of Egypt in 1805. To strengthen his own position, he resolved to modernise the country and called on foreigners with a wide range of skills. Egypt experienced a wave of immigration that would last more than a century. His dynasty came to an end in 1952 with the departure of King Farouk I, driven from Egypt by the Free Officers Committee. Through a few examples, I would like to show how this Alexandria, this *Europa ad Aegyptum*, became a crossroads where East and West met.
 
@@ -156,7 +158,7 @@ That Alexandria, a free city open to the world, a place where different cultures
 
 Having spent my entire youth in Alexandria, from 1938 to 1958, I owe it both my early sense of who I was and my sense of belonging to several cultural and spiritual traditions, including Arab Muslim and Egyptian Coptic traditions. I have never doubted my identity, and I have never felt like a foreigner in any of the countries where I have lived: Egypt, Italy, Canada and Switzerland. Today I think of humanity as my tribe and the Earth as my village. This outlook helped many cosmopolitan Alexandrians find their place in the countries that took them in.
 
-## A noble and happy calling
+### A noble and happy calling
 
 During these two periods in its long history, Alexandria, a “flash of light across the millennia” (Ungaretti), served as a bridge between East and West. In antiquity it brought together Pharaonic civilisation, Hellenistic civilisation and Hebrew spirituality; later it brought together the Arab Muslim world and the Europe of the Enlightenment. The role seems to have suited the city: during both periods it developed rapidly in economic, social and cultural terms, and among its people there prevailed a spirit of lightness, expressed in poetry and *nokat* (jokes), of tolerance and of joy in living.
 

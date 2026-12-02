@@ -1,32 +1,39 @@
 <div class="languages">
-  {{ .Inner }}
-
   <button
     type="button"
     class="languages-toggle"
     hidden
   ></button>
+
+  {{ .Inner }}
 </div>
 
 <style>
-  .languages {
-    position: relative;
-    margin-block-start: 1em;
-  }
+.languages {
+  position: relative;
+  display: flow-root;
+  margin-block-start: 1em;
+}
 
-  .languages-toggle {
-    color: var(--linkcolor);
+.languages-toggle {
+  position: sticky;
+  top: 1rem;
+  float: left;
+  margin-top: 1rem;
+  margin-left: -3rem;
+  z-index: 10;
 
-    appearance: none;
-    border: 0;
-    background: none;
-    padding: 0.25rem;
+  color: var(--linkcolor);
+  appearance: none;
+  border: 0;
+  background: none;
+  padding: 0.25rem;
 
-    font: inherit;
-    font-size: 2rem;
-    line-height: 1;
-    cursor: pointer;
-  }
+  font: inherit;
+  font-size: 1.5rem;
+  line-height: 1;
+  cursor: pointer;
+}
 </style>
 
 <script>
@@ -52,9 +59,13 @@
         language.hidden = index !== current;
       });
 
-      const emoji = languages[next].dataset.emoji;
-      const lang = languages[next].getAttribute('lang');
-      const label = `Switch language to ${lang || emoji}`;
+      const names = new Intl.DisplayNames(['en'], {
+        type: 'language'
+      });
+
+      const nextLang = languages[next].getAttribute('lang');
+      const label = `Switch language to ${names.of(nextLang)}.`;
+      const emoji = languages[current].dataset.emoji;
 
       button.textContent = emoji;
       button.setAttribute('aria-label', label);
