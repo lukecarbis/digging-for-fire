@@ -1,0 +1,72 @@
+<div class="languages">
+  {{ .Inner }}
+
+  <button
+    type="button"
+    class="languages-toggle"
+    hidden
+  ></button>
+</div>
+
+<style>
+  .languages {
+    position: relative;
+    margin-block-start: 1em;
+  }
+
+  .languages-toggle {
+    color: var(--linkcolor);
+
+    appearance: none;
+    border: 0;
+    background: none;
+    padding: 0.25rem;
+
+    font: inherit;
+    font-size: 2rem;
+    line-height: 1;
+    cursor: pointer;
+  }
+</style>
+
+<script>
+  (() => {
+    const container = document.currentScript
+      .previousElementSibling
+      .previousElementSibling;
+
+    const languages = [...container.querySelectorAll(
+      ':scope > .language'
+    )];
+
+    const button = container.querySelector('.languages-toggle');
+
+    if (languages.length < 2) return;
+
+    let current = 0;
+
+    function update() {
+      const next = (current + 1) % languages.length;
+
+      languages.forEach((language, index) => {
+        language.hidden = index !== current;
+      });
+
+      const emoji = languages[next].dataset.emoji;
+      const lang = languages[next].getAttribute('lang');
+      const label = `Switch language to ${lang || emoji}`;
+
+      button.textContent = emoji;
+      button.setAttribute('aria-label', label);
+      button.setAttribute('title', label);
+      button.hidden = false;
+    }
+
+    button.addEventListener('click', () => {
+      current = (current + 1) % languages.length;
+      update();
+    });
+
+    update();
+  })();
+</script>

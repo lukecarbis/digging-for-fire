@@ -1,0 +1,7 @@
+<div
+  class="language"
+  data-emoji="{{ .Get "emoji" }}"
+  {{ with .Get "lang" }}lang="{{ . }}"{{ end }}
+>
+  {{ trim .Inner " \t\r\n" | .Page.RenderString (dict "display" "block") }}
+</div>
