@@ -5,7 +5,7 @@ categories:
   - History
 ---
 
-This talk was given by **Sandro Manzoni, at a roundtable organised by Alex-Med in Alexandria, on the 28th–30th of April in 2004.
+This talk was given by **Sandro Manzoni**, at a roundtable organised by Alex-Med in Alexandria, on the 28th–30th of April in 2004.
 
 It was Published in Alexandrie Info, no. 23, December 2004, pp. 8–11.
 
